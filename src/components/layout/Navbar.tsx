@@ -252,22 +252,22 @@ export default function Navbar() {
                     <ChevronDown
                       size={14}
                       strokeWidth={2.5}
-                      className={`transition-transform duration-200 ${menuOpen ? "rotate-180" : ""}`}
+                      className={`transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] ${menuOpen ? "rotate-180" : ""}`}
                     />
                   </NavLink>
 
                   {/* DROPDOWN */}
                   <div
-                    className={`absolute left-1/2 top-full z-50 -translate-x-1/2 pt-5 transition-all duration-200 ease-out ${
-                      menuOpen
-                        ? "visible translate-y-0 opacity-100"
-                        : "invisible -translate-y-1 opacity-0"
-                    }`}
+                    className="absolute left-1/2 top-full z-50 -translate-x-1/2 pt-5"
                     inert={!menuOpen}
                   >
                     <div
-                      className={`relative overflow-hidden rounded-3xl bg-white shadow-pop ${
+                      className={`relative origin-top overflow-hidden bg-white shadow-pop will-change-transform transition-[opacity,transform] ${
                         multiColumn ? "w-[34rem]" : "w-72"
+                      } ${
+                        menuOpen
+                          ? "pointer-events-auto translate-y-0 scale-100 opacity-100 duration-[240ms] ease-[cubic-bezier(0.16,1,0.3,1)]"
+                          : "pointer-events-none -translate-y-2 scale-[0.97] opacity-0 duration-150 ease-[cubic-bezier(0.4,0,1,1)]"
                       }`}
                     >
                       <ul
@@ -275,16 +275,22 @@ export default function Navbar() {
                           multiColumn ? "grid-cols-2" : "grid-cols-1"
                         }`}
                       >
-                        {l.children.map((c) => {
+                        {l.children.map((c, index) => {
                           const Icon = iconFor(c.label);
                           return (
-                            <li key={c.label}>
+                            <li
+                              key={c.label}
+                              style={{ transitionDelay: menuOpen ? `${60 + index * 14}ms` : "0ms" }}
+                              className={`transition-[opacity,transform] duration-200 ease-out ${
+                                menuOpen ? "translate-y-0 opacity-100" : "translate-y-1 opacity-0"
+                              }`}
+                            >
                               <Link
                                 to={c.to}
                                 onClick={() => setOpenMenu(null)}
-                                className="group/item flex items-center gap-2.5 rounded-xl px-2.5 py-2 transition-colors"
+                                className="group/item flex items-center gap-2.5 px-2.5 py-2"
                               >
-                                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-navy-900/[0.05] text-navy-900 transition-transform duration-200 group-hover/item:scale-105">
+                                <span className="flex h-8 w-8 shrink-0 items-center justify-center bg-navy-900/[0.05] text-navy-900 transition-transform duration-200 group-hover/item:scale-105">
                                   <Icon size={15} strokeWidth={2.2} />
                                 </span>
                                 <span className="text-[13px] font-semibold leading-snug text-navy-900/75 transition-colors group-hover/item:text-navy-900">
@@ -327,7 +333,7 @@ export default function Navbar() {
 
       {/* MOBILE PANEL */}
       <div
-        className={`grid bg-cream transition-[grid-template-rows,opacity] duration-300 ease-out lg:hidden ${
+        className={`grid bg-cream transition-[grid-template-rows,opacity] duration-[420ms] ease-[cubic-bezier(0.16,1,0.3,1)] lg:hidden ${
           open ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
         }`}
       >
@@ -378,14 +384,14 @@ export default function Navbar() {
                       <span className="font-display text-[15px] font-medium">{l.label}</span>
                       <ChevronDown
                         size={17}
-                        className={`text-muted transition-transform duration-200 ${
+                        className={`text-muted transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] ${
                           isExpanded ? "rotate-180" : ""
                         }`}
                       />
                     </button>
 
                     <div
-                      className={`grid transition-[grid-template-rows] duration-300 ease-out ${
+                      className={`grid transition-[grid-template-rows] duration-[360ms] ease-[cubic-bezier(0.16,1,0.3,1)] ${
                         isExpanded ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
                       }`}
                     >
