@@ -1,14 +1,3 @@
-import {
-  headmasterImg,
-  teacher1,
-  teacher2,
-  teacher3,
-  teacher4,
-  teacher5,
-  teacher6,
-  img,
-} from "@/lib/images";
-
 export type StaffMember = {
   name: string;
   role: string;
@@ -26,7 +15,7 @@ export type StaffSection = {
 export const headmaster: StaffMember = {
   name: "Mr. Kwame Osei",
   role: "Headmaster",
-  image: headmasterImg,
+  image: "/staff/kwame-osei.jpg",
 };
 
 // Teaching staff by grade level
@@ -34,12 +23,12 @@ export const grade7Teachers: StaffMember[] = [
   {
     name: "Ms. Ama Mensah",
     role: "Grade 7 Teacher",
-    image: teacher1,
+    image: "/staff/ama-mensah.jpg",
   },
   {
     name: "Mr. Kwaku Osei",
     role: "Grade 7 Teacher",
-    image: teacher2,
+    image: "/staff/kwaku-osei.jpg",
   },
 ];
 
@@ -47,12 +36,12 @@ export const grade56Teachers: StaffMember[] = [
   {
     name: "Ms. Efua Abrefa",
     role: "Grade 5 Teacher",
-    image: teacher3,
+    image: "/staff/efua-abrefa.jpg",
   },
   {
     name: "Mr. Kofi Boakye",
     role: "Grade 6 Teacher",
-    image: teacher4,
+    image: "/staff/kofi-boakye.jpg",
   },
 ];
 
@@ -60,26 +49,26 @@ export const primaryTeachers: StaffMember[] = [
   {
     name: "Ms. Ama Osei",
     role: "Creche Teacher",
-    image: teacher5,
+    image: "/staff/ama-osei.jpg",
   },
   {
     name: "Ms. Akosua Adjei",
     role: "Kindergarten Teacher",
-    image: teacher6,
+    image: "/staff/akosua-adjei.jpg",
   },
   {
     name: "Mr. Kweku Asante",
     role: "Grade 1 Teacher",
-    image: img.facade,
+    image: "/staff/kweku-asante.jpg",
   },
   {
     name: "Ms. Ama Yeboah",
     role: "Grade 2 Teacher",
-    image: img.classroomCollab,
+    image: "/staff/ama-yeboah.jpg",
   },
   {
     name: "Mr. Kofi Baiden",
     role: "Grade 3 Teacher",
-    image: img.classroomStudy,
+    image: "/staff/kofi-baiden.jpg",
   },
 ];
