@@ -15,6 +15,7 @@ export type StaffSection = {
 export const headmaster: StaffMember = {
   name: "Mr. Kwame Osei",
   role: "Headmaster",
+  image: headmasterImg,
 };
 
 // Teaching staff by grade level
@@ -33,10 +34,12 @@ export const grade56Teachers: StaffMember[] = [
   {
     name: "Ms. Efua Abrefa",
     role: "Grade 5 Teacher",
+    image: teacher3,
   },
   {
     name: "Mr. Kofi Boakye",
     role: "Grade 6 Teacher",
+    image: teacher4,
   },
 ];
 
