@@ -23,10 +23,12 @@ export const grade7Teachers: StaffMember[] = [
   {
     name: "Ms. Ama Mensah",
     role: "Grade 7 Teacher",
+    image: teacher1,
   },
   {
     name: "Mr. Kwaku Osei",
     role: "Grade 7 Teacher",
+    image: teacher2,
   },
 ];
 
