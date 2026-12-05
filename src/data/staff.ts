@@ -49,21 +49,26 @@ export const primaryTeachers: StaffMember[] = [
   {
     name: "Ms. Ama Osei",
     role: "Creche Teacher",
+    image: teacher5,
   },
   {
     name: "Ms. Akosua Adjei",
     role: "Kindergarten Teacher",
+    image: teacher6,
   },
   {
     name: "Mr. Kweku Asante",
     role: "Grade 1 Teacher",
+    image: facade,
   },
   {
     name: "Ms. Ama Yeboah",
     role: "Grade 2 Teacher",
+    image: classroomCollab,
   },
   {
     name: "Mr. Kofi Baiden",
     role: "Grade 3 Teacher",
+    image: classroomStudy,
   },
 ];
