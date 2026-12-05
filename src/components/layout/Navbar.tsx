@@ -262,7 +262,7 @@ export default function Navbar() {
                     inert={!menuOpen}
                   >
                     <div
-                      className={`relative origin-top overflow-hidden bg-white shadow-pop will-change-transform transition-[opacity,transform] ${
+                      className={`relative origin-top overflow-hidden bg-white shadow-pop will-change-[opacity,translate,scale] transition-[opacity,translate,scale] ${
                         multiColumn ? "w-[34rem]" : "w-72"
                       } ${
                         menuOpen
@@ -281,7 +281,7 @@ export default function Navbar() {
                             <li
                               key={c.label}
                               style={{ transitionDelay: menuOpen ? `${60 + index * 14}ms` : "0ms" }}
-                              className={`transition-[opacity,transform] duration-200 ease-out ${
+                              className={`transition-[opacity,translate] duration-200 ease-out ${
                                 menuOpen ? "translate-y-0 opacity-100" : "translate-y-1 opacity-0"
                               }`}
                             >
