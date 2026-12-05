@@ -10,6 +10,7 @@ import Contact from "@/pages/Contact";
 import Gallery from "@/pages/Gallery";
 import Programmes from "@/Programmes";
 import SmartTribeCompetition from "@/pages/SmartTribeCompetition";
+import Staff from "@/pages/Staff";
 
 export default function App() {
   return (
@@ -25,6 +26,7 @@ export default function App() {
         <Route path="contact" element={<Contact />} />
         <Route path="programmes" element={<Programmes />} />
         <Route path="smarttribe-competition" element={<SmartTribeCompetition />} />
+        <Route path="staff" element={<Staff />} />
       </Route>
     </Routes>
   );
