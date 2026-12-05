@@ -1,3 +1,14 @@
+import {
+  headmasterImg,
+  teacher1,
+  teacher2,
+  teacher3,
+  teacher4,
+  teacher5,
+  teacher6,
+  img,
+} from "@/lib/images";
+
 export type StaffMember = {
   name: string;
   role: string;
@@ -59,16 +70,16 @@ export const primaryTeachers: StaffMember[] = [
   {
     name: "Mr. Kweku Asante",
     role: "Grade 1 Teacher",
-    image: facade,
+    image: img.facade,
   },
   {
     name: "Ms. Ama Yeboah",
     role: "Grade 2 Teacher",
-    image: classroomCollab,
+    image: img.classroomCollab,
   },
   {
     name: "Mr. Kofi Baiden",
     role: "Grade 3 Teacher",
-    image: classroomStudy,
+    image: img.classroomStudy,
   },
 ];
