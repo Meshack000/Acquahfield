@@ -1,6 +1,7 @@
 import { Heart, Shield, Users, User } from "lucide-react";
 import PageHeader from "@/components/ui/pageheader";
 import { headmaster, grade7Teachers, grade56Teachers, primaryTeachers } from "@/data/staff";
+import { headmasterImg, teacher1, teacher2, teacher3, teacher4, teacher5, teacher6 } from "@/lib/images";
 import { school } from "@/data/site";
 import Button from "@/components/ui/buttons";
 
@@ -61,16 +62,17 @@ export default function Staff() {
 
             <div className="p-6 space-y-4">
               {section.members.map((member) => (
-                <div
-                  key={member.name}
-                  className="flex items-start gap-3"
-                >
-                  <User
-                    size={24}
-                    className="flex-shrink-0 text-brand-600"
-                    aria-label="staff member"
-                  />
-                  <div className="flex-1">
+                <div className="flex items-start gap-3">
+                  {member.image && (
+                    <img
+                      src={member.image}
+                      alt={member.name}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-16 w-16 rounded-full object-cover flex-shrink-0"
+                    />
+                  )}
+                  <div className="flex-1 min-w-0">
                     <h3 className="font-medium">{member.name}</h3>
                     <p className="text-sm text-muted">{member.role}</p>
                   </div>
