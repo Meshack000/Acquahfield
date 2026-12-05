@@ -38,33 +38,29 @@ const teachingGroups = [
 
 function StaffCard({ member }: { member: StaffMember }) {
   return (
-    <article className="group">
-      <div className="relative overflow-hidden rounded-card bg-brand-50 shadow-soft ring-1 ring-navy-900/[0.04]">
+    <article className="group flex min-h-32 items-center gap-4 rounded-2xl border border-navy-900/[0.06] bg-white p-3 shadow-soft transition duration-200 hover:-translate-y-1 hover:shadow-pop">
+      <div className="h-20 w-20 shrink-0 overflow-hidden rounded-xl bg-brand-50 sm:h-24 sm:w-24">
         {member.image ? (
           <img
             src={member.image}
             alt={`${member.name}, ${member.role}`}
             loading="lazy"
             decoding="async"
-            className="aspect-[4/5] w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+            className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
           />
         ) : (
-          <div className="flex aspect-[4/5] w-full items-center justify-center bg-brand-50 text-brand-200">
-            <Users size={56} />
+          <div className="flex h-full w-full items-center justify-center text-brand-500">
+            <Users size={30} />
           </div>
         )}
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent"
-        />
-        <div className="absolute inset-x-0 bottom-0 p-5 text-white sm:p-6">
-          <p className="font-display text-[11px] font-medium uppercase tracking-[0.16em] text-sunshine">
-            {member.role}
-          </p>
-          <h3 className="mt-1.5 text-xl font-semibold leading-snug text-white">
-            {member.name}
-          </h3>
-        </div>
+      </div>
+      <div className="min-w-0 py-2">
+        <p className="font-display text-[11px] font-bold uppercase tracking-[0.13em] text-brand-600">
+          {member.role}
+        </p>
+        <h3 className="mt-1 break-words text-lg font-semibold leading-snug text-navy-900">
+          {member.name}
+        </h3>
       </div>
     </article>
   );
@@ -81,19 +77,19 @@ export default function Staff() {
 
       {/* HEADMASTER */}
       <section className="bg-brand-50/70">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 sm:py-20 lg:grid-cols-[0.8fr_1.2fr]">
-          <div className="relative mx-auto w-full max-w-md lg:max-w-none">
+        <div className="mx-auto grid max-w-7xl items-center gap-8 px-5 py-12 sm:gap-12 sm:py-16 lg:grid-cols-[240px_1fr]">
+          <div className="relative mx-auto w-full max-w-[190px] sm:max-w-[220px]">
             <div
               aria-hidden="true"
-              className="absolute -left-3 -top-3 h-full w-full rounded-[2.25rem] bg-bubblegum/15"
+              className="absolute -left-2 -top-2 h-full w-full rounded-2xl bg-bubblegum/15"
             />
             <img
               src={headmaster.image}
               alt={`${headmaster.name}, ${headmaster.role}`}
               decoding="async"
-              className="relative aspect-[4/5] w-full rounded-[2rem] object-cover shadow-pop"
+              className="relative aspect-[4/5] w-full rounded-2xl object-cover shadow-pop"
             />
-            <span className="absolute -bottom-4 right-5 rounded-full bg-white px-4 py-2 font-display text-xs font-semibold text-navy-900 shadow-soft">
+            <span className="absolute -bottom-3 right-2 rounded-full bg-white px-3 py-1.5 font-display text-xs font-semibold text-navy-900 shadow-soft">
               Leadership
             </span>
           </div>
@@ -105,7 +101,7 @@ export default function Staff() {
             <h2 className="mt-3 text-3xl font-semibold sm:text-4xl">
               A school built around every child
             </h2>
-            <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
               {headmaster.name} leads a team of educators who put each child’s curiosity at
               the centre of school life. From the first day in creche to the final year of
               primary, our teachers work closely with families to help every pupil feel known,
@@ -132,7 +128,7 @@ export default function Staff() {
 
       {/* INTRO */}
       <section className="mx-auto max-w-7xl px-5 pt-16 sm:pt-20">
-        <div className="max-w-2xl">
+        <div className="mx-auto max-w-2xl text-center">
           <p className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.14em] text-brand-600">
             <Sparkles size={15} className="text-bubblegum" />
             Our people
@@ -166,7 +162,7 @@ export default function Staff() {
             </p>
           </div>
 
-          <div className="mt-8 grid gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {group.members.map((member) => (
               <StaffCard key={member.name} member={member} />
             ))}
