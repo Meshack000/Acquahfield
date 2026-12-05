@@ -1,0 +1,64 @@
+export type StaffMember = {
+  name: string;
+  role: string;
+  grade?: string;
+  image?: string;
+};
+
+export type StaffSection = {
+  title: string;
+  description: string;
+  members: StaffMember[];
+};
+
+// Headmaster
+export const headmaster: StaffMember = {
+  name: "Mr. Kwame Osei",
+  role: "Headmaster",
+};
+
+// Teaching staff by grade level
+export const grade7Teachers: StaffMember[] = [
+  {
+    name: "Ms. Ama Mensah",
+    role: "Grade 7 Teacher",
+  },
+  {
+    name: "Mr. Kwaku Osei",
+    role: "Grade 7 Teacher",
+  },
+];
+
+export const grade56Teachers: StaffMember[] = [
+  {
+    name: "Ms. Efua Abrefa",
+    role: "Grade 5 Teacher",
+  },
+  {
+    name: "Mr. Kofi Boakye",
+    role: "Grade 6 Teacher",
+  },
+];
+
+export const primaryTeachers: StaffMember[] = [
+  {
+    name: "Ms. Ama Osei",
+    role: "Creche Teacher",
+  },
+  {
+    name: "Ms. Akosua Adjei",
+    role: "Kindergarten Teacher",
+  },
+  {
+    name: "Mr. Kweku Asante",
+    role: "Grade 1 Teacher",
+  },
+  {
+    name: "Ms. Ama Yeboah",
+    role: "Grade 2 Teacher",
+  },
+  {
+    name: "Mr. Kofi Baiden",
+    role: "Grade 3 Teacher",
+  },
+];
