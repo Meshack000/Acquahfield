@@ -1,14 +1,11 @@
-import { Heart, Shield, Users, User } from "lucide-react";
 import PageHeader from "@/components/ui/pageheader";
 import { headmaster, grade7Teachers, grade56Teachers, primaryTeachers } from "@/data/staff";
-import { headmasterImg, teacher1, teacher2, teacher3, teacher4, teacher5, teacher6 } from "@/lib/images";
-import { school } from "@/data/site";
-import Button from "@/components/ui/buttons";
 
 export type StaffMember = {
   name: string;
   role: string;
   grade?: string;
+  image?: string;
 };
 
 export type StaffSection = {

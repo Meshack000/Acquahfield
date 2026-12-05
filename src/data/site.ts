@@ -33,6 +33,7 @@ export const navLinks: NavItem[] = [
       { label: "Certification", to: "/achievements#certification" },
       { label: "Graduation", to: "/achievements#graduation" },
       { label: "Gallery", to: "/gallery" },
+      { label: "Our staff", to: "/staff" },
     ],
   },
   {
