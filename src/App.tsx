@@ -14,7 +14,6 @@ import Staff from "@/pages/Staff";
 import CampusLife from "@/pages/CampusLife";
 import NotFound from "@/pages/NotFound";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
-import Gallery from "@/pages/Gallery";
 import { CrechePage, JhsPage, KgPage, PrimaryPage } from "@/pages/AcademicsSubPages";
 import {
   ApplyPage,

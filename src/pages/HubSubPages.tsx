@@ -1,7 +1,6 @@
 import { Heart, Users, History, ClipboardList, Banknote, ClipboardCheck, Trophy, Shapes, Camera } from "lucide-react";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import PageHeader from "@/components/ui/pageheader";
-import Button from "@/components/ui/buttons";
 import EnquiryForm from "@/components/ui/EnquiryForm";
 
 type SubPageProps = {
@@ -118,7 +117,7 @@ export function ApplyPage() {
       <PageHeader eyebrow="Admissions" title="Apply" text="Tell us a little about your child and the programme you are interested in." />
       <section id="apply" className="mx-auto max-w-3xl px-5 py-20">
         <div className="rounded-card bg-white p-8 shadow-pop md:p-12">
-          <EnquiryForm formName="admissions-application" showLevel />
+          <EnquiryForm formName="enquiry" showLevel />
         </div>
       </section>
     </>
