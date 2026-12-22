@@ -1,4 +1,3 @@
-import { Heart, Users, History, ClipboardList, Banknote, ClipboardCheck, Trophy, Shapes, Camera } from "lucide-react";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import PageHeader from "@/components/ui/pageheader";
 import EnquiryForm from "@/components/ui/EnquiryForm";
@@ -154,4 +153,3 @@ export function ClubsPage() {
   );
 }
 
-export const subPageIcons = { Heart, Users, History, ClipboardList, Banknote, ClipboardCheck, Trophy, Shapes, Camera };

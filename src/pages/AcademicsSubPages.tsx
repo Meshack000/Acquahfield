@@ -1,4 +1,3 @@
-import { Baby, Blocks, GraduationCap, School } from "lucide-react";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import PageHeader from "@/components/ui/pageheader";
 import Button from "@/components/ui/buttons";
@@ -49,5 +48,3 @@ export function PrimaryPage() {
 export function JhsPage() {
   return <AcademicLevel name="Junior High School" ages="Junior High programme" intro="Our Junior High pathway information is available through the admissions team. Please contact the school to confirm current JHS provision and placement options." highlights={["Programme guidance", "Transition support", "Admissions advice"]} />;
 }
-
-export const academicPageIcons = { creche: Baby, kg: Blocks, primary: School, jhs: GraduationCap };
