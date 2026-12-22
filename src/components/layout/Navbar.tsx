@@ -114,9 +114,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-50">
       {/* UTILITY STRIP */}
       <div
-        className={`hidden overflow-hidden bg-navy-950 text-brand-200 transition-[max-height] duration-300 ease-out lg:block ${
-          scrolled ? "max-h-0" : "max-h-9"
-        }`}
+        className="hidden h-9 overflow-hidden bg-navy-950 text-brand-200 lg:block"
       >
         <div className="mx-auto flex h-9 max-w-7xl items-center justify-between gap-6 px-5 text-[11.5px] font-semibold">
           <div className="flex min-w-0 items-center gap-5">
